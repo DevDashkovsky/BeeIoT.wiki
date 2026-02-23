@@ -2,10 +2,9 @@
 
 **Оглавление:**
 1. [Главная страница](#-главная-страница)
-3. [Результаты нагрузочного тестирования](#-результаты-нагрузочного-тестирования)
-4. [MQTT vs HTTP: Архитектурное исследование](#-mqtt-vs-http-архитектурное-исследование)
-5. [API Reference](#-api-reference)
-6. [MQTT Protocol](#-mqtt-protocol)
+3. [Результаты нагрузочного тестирования](https://github.com/DevDashkovsky/BeeIoT/wiki/Load-testing)
+4. [MQTT vs HTTP: Архитектурное исследование](https://github.com/DevDashkovsky/BeeIoT/wiki/MQTT-vs-HTTP)
+
 
 ---
 
